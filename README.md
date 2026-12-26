@@ -1,1 +1,3 @@
-# Comp-Chem-journey
+# Computational Chemistry Journey 
+
+Cheminformatics
